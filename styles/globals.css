@@ -1,0 +1,25 @@
+/* globals.css — YellowFlag broadcast aesthetic
+   Navy/yellow · scoreboard energy · clean but bold */
+
+:root {
+  --bg:      #1A1F2E;
+  --surface: #242938;
+  --yellow:  #D4A017;   /* flag yellow */
+  --red:     #C0392B;   /* high risk */
+  --green:   #27AE60;   /* watch */
+  --text:    #F0F0F0;
+  --muted:   #8892A4;
+  --border:  #2E3550;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: sans-serif; }
+
+/* TODO: .flag-card — left border color from risk level var */
+/* TODO: .flag-card .term-highlight — bold + background: rgba(212,160,23,0.25) */
+/* TODO: .disclaimer-overlay — fixed full viewport, z-index 9999, dark bg */
+/* TODO: .disclaimer-modal — centered card, max-width 560px, surface bg */
+/* TODO: .disclaimer-footer — small text, muted color, border-top */
+/* TODO: .report-header — flex row, thumb + meta + badges */
+/* TODO: timestamp links — monospace, yellow color, no underline until hover */
+/* TODO: .scan-input — flex row, full-width input + button */
